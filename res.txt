@@ -1,0 +1,63 @@
+posison 10%
+
+Processing dataset: MNIST
+
+   Clean Accuracy (BA): 0.9613
+   Attack Success (ASR): 0.7252
+
+
+
+FashionMNIST
+   Clean Accuracy (BA): 0.8292
+   Attack Success (ASR): 0.7946
+
+
+SVHN
+   Clean Accuracy (BA): 0.7071
+   Attack Success (ASR): 0.7525
+
+CIFAR10
+   Clean Accuracy (BA): 0.4562
+   Attack Success (ASR): 0.6269
+
+
+
+CIFAR100
+   Clean Accuracy (BA): 0.2930
+   Attack Success (ASR): 0.3899
+
+
+
+ImageNet
+
+
+------------------------------------------------------------
+
+posion 20%
+
+Processing dataset: MNIST
+   Clean Accuracy (BA): 0.9623
+   Attack Success (ASR): 0.8717
+
+
+
+FashionMNIST
+   Clean Accuracy (BA): 0.8306
+   Attack Success (ASR): 0.8671
+
+
+
+SVHN
+   Clean Accuracy (BA): 0.6905
+   Attack Success (ASR): 0.7846
+
+
+
+CIFAR10
+   Clean Accuracy (BA): 0.4563
+   Attack Success (ASR): 0.6395
+
+
+CIFAR100
+   Clean Accuracy (BA): 0.2918
+   Attack Success (ASR): 0.4038
